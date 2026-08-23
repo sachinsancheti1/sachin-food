@@ -4,3 +4,4 @@ yarn.lock
 .svelte-kit/
 build/
 dist/
+studio/.sanity/
