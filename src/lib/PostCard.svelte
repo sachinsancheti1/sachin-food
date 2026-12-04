@@ -41,12 +41,12 @@
         </a>
         <div>
           <hr />
-          <small
-            >{format(new Date(post.consumedAt), 'hh:mm')} on
-            <a class="dashing" href="/day/{format(new Date(post.consumedAt), 'yyyy-MM-dd')}"
-              >{format(new Date(post.consumedAt), 'do MMM yy')}</a
-            ></small
-          >
+          <small>
+            {format(new Date(post.consumedAt), 'hh:mm')} on
+            <a class="dashing" href="/day/{format(new Date(post.consumedAt), 'yyyy-MM-dd')}">
+              {format(new Date(post.consumedAt), 'do MMM yy')}
+            </a>
+          </small>
         </div>
       </div>
       <div class="card-bottom">
