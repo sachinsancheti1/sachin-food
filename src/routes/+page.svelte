@@ -1,6 +1,6 @@
 <script>
-  import PostsGrid from '$lib/PostsGrid.svelte'
-  import DaysButton from '$lib/DaysButton.svelte'
+  import PostsGrid from '#lib/PostsGrid.svelte'
+  import DaysButton from '#lib/DaysButton.svelte'
 
   /** @type {import('./$types').PageData} */
   let {data} = $props()

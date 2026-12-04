@@ -1,5 +1,5 @@
 import {error} from '@sveltejs/kit'
-import {client} from '$lib/sanityClient'
+import {client} from '#lib/sanityClient.js'
 
 /** type {import('./$types').PageLoad} */
 // Fetch all valid posts & authors to display in the homepage

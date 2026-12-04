@@ -1,6 +1,6 @@
 <script>
-  import PostsGrid from '$lib/PostsGrid.svelte'
-  import SanityImage from '$lib/SanityImage.svelte'
+  import PostsGrid from '#lib/PostsGrid.svelte'
+  import SanityImage from '#lib/SanityImage.svelte'
   import {toHTML} from '@portabletext/to-html'
 
   let {data} = $props()

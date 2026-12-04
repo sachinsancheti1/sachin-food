@@ -1,5 +1,5 @@
 <script>
-  import PostCard from '$lib/PostCard.svelte'
+  import PostCard from '#lib/PostCard.svelte'
 
   let {posts = []} = $props()
 </script>
