@@ -1,6 +1,6 @@
 import {error} from '@sveltejs/kit'
-import {AUTHOR_CARD_FRAGMENT, getPostsQuery} from '$lib/queries'
-import {client} from '$lib/sanityClient'
+import {AUTHOR_CARD_FRAGMENT, getPostsQuery} from '#lib/queries.js'
+import {client} from '#lib/sanityClient.js'
 
 /** @type {import('./$types').PageLoad} */
 // Fetch all valid posts & authors to display in the homepage

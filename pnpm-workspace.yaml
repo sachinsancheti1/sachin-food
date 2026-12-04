@@ -1,14 +1,16 @@
 packages:
   - 'studio'
+
+# Security patches for transitive deps whose parents pin a vulnerable version
+# (all reached via sanity > @sanity/cli tooling). Each key is scoped to the
+# vulnerable range only, so an override can never drag an unrelated consumer
+# across a major version (an open-ended `cookie: '>=0.7.0'` did exactly that
+# and broke the SvelteKit build). Re-run `pnpm audit` before adding or removing.
 overrides:
-  cookie@<0.7.0: '>=0.7.0'
-  rollup: '>=4.59.0'
-  flatted: '>=3.4.2'
-  picomatch: '>=4.0.4'
-  minimatch: '>=3.1.4'
-  ajv: '^6.14.0'
-  js-yaml: '>=4.1.1'
-  postcss: '>=8.5.10'
-  esbuild: '>=0.28.1'
-  smol-toml: '>=1.6.1'
-  uuid: '>=11.1.1'
+  'js-yaml@>=3.0.0 <3.15.2': '^3.15.2' # @vercel/frameworks pins 3.13.1
+  'smol-toml@<1.9.0': '^1.9.0' # @vercel/frameworks pins 1.5.2
+  'ws@>=8.0.0 <8.23.0': '^8.23.0' # @module-federation/dts-plugin pins 8.21.3
+  # No patched release exists on these majors; the consumers' API usage
+  # (oclif: named `minimatch` export, skills: `tar.x`) is unchanged in the next one.
+  'minimatch@>=10.0.0 <11.0.8': '^11.0.8'
+  'tar@>=7.0.0 <8.0.2': '^8.0.2'

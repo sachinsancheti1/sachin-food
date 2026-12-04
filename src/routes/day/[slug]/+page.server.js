@@ -1,7 +1,8 @@
 import {error} from '@sveltejs/kit'
-import {client} from '$lib/sanityClient'
-import {dev} from '$app/environment'
+import {client} from '#lib/sanityClient.js'
+import {dev} from '$app/env'
 import {addDays} from 'date-fns'
+
 export const csr = false
 
 /** @type {import('./$types').PageServerLoad} */

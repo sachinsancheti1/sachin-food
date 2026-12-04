@@ -1,5 +1,5 @@
 import {createClient} from '@sanity/client'
-import imageUrlBuilder from '@sanity/image-url'
+import {createImageUrlBuilder} from '@sanity/image-url'
 
 const projectId = '7b9gtmpn'
 const dataset = 'production'
@@ -11,7 +11,7 @@ export const client = createClient({
   useCdn: true
 })
 
-const builder = imageUrlBuilder(client)
+const builder = createImageUrlBuilder(client)
 
 export const urlFor = (source) => {
   return builder.image(source)

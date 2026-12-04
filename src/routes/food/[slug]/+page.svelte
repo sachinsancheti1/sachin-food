@@ -1,6 +1,6 @@
 <script>
   import {toHTML} from '@portabletext/to-html'
-  import SanityImage from '$lib/SanityImage.svelte'
+  import SanityImage from '#lib/SanityImage.svelte'
   import {format} from 'date-fns'
 
   /** @type {import('./$types').PageData} */

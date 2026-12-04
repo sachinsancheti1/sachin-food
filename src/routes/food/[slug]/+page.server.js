@@ -1,11 +1,11 @@
 import {error} from '@sveltejs/kit'
-import {AUTHOR_CARD_FRAGMENT} from '$lib/queries'
-import {client} from '$lib/sanityClient'
-import {dev} from '$app/environment'
+import {AUTHOR_CARD_FRAGMENT} from '#lib/queries.js'
+import {client} from '#lib/sanityClient.js'
+import {dev} from '$app/env'
+
 export const csr = false
 
 // Gets a specific blog post from its slug.current value
-
 /** @type {import('./$types').PageServerLoad} */
 export async function load({params}) {
   if (dev) {

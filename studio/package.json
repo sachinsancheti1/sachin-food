@@ -9,27 +9,28 @@
     "start": "sanity start",
     "build": "sanity build",
     "deploy": "sanity deploy",
-    "deploy-graphql": "sanity graphql deploy"
+    "deploy-graphql": "sanity graphql deploy",
+    "lint": "eslint ."
   },
   "keywords": [
     "sanity"
   ],
   "dependencies": {
-    "@sanity/dashboard": "^6.0.18",
-    "@sanity/vision": "^6.10.1",
+    "@sanity/dashboard": "^6.0.24",
+    "@sanity/vision": "^6.27.0",
     "date-fns": "^4.4.0",
     "input-slider": "^0.1.12",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "sanity": "^6.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.27.0",
     "sanity-plugin-dashboard-dad-jokes": "^2.0.0",
-    "sanity-plugin-media": "^6.1.6",
-    "styled-components": "^6.5.3"
+    "sanity-plugin-media": "^7.0.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@sanity/eslint-config-studio": "^6.0.0",
-    "eslint": "^9.39.5",
-    "prettier": "^3.9.6",
+    "@sanity/eslint-config-studio": "^7.0.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "typescript": "^6.0.3"
   },
   "prettier": {
@@ -38,5 +39,5 @@
     "bracketSpacing": false,
     "singleQuote": true
   },
-  "packageManager": "pnpm@10.13.0"
+  "packageManager": "pnpm@10.34.9"
 }

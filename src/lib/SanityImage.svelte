@@ -1,6 +1,6 @@
 <script>
   import {urlFor} from './sanityClient'
-  import {browser} from '$app/environment'
+  import {browser} from '$app/env'
 
   let {image, maxWidth = 1200, alt = undefined, loading = 'lazy'} = $props()
 

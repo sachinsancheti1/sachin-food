@@ -1,8 +1,8 @@
 import {error} from '@sveltejs/kit'
+import {getPostsQuery} from '#lib/queries.js'
+import {client} from '#lib/sanityClient.js'
+import {dev} from '$app/env'
 
-import {getPostsQuery} from '$lib/queries'
-import {client} from '$lib/sanityClient'
-import {dev} from '$app/environment'
 export const csr = false
 
 // Gets a specific author from its slug.current value
