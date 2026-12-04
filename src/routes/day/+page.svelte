@@ -13,13 +13,13 @@
 <ul>
   {#each data.uniquedays as day (day.consumedAt)}
     <li>
-      <a href="/day/{format(new Date(day.consumedAt), 'yyyy-MM-dd')}"
-        >{new Date(day.consumedAt).toLocaleDateString('en', {
+      <a href="/day/{format(new Date(day.consumedAt), 'yyyy-MM-dd')}">
+        {new Date(day.consumedAt).toLocaleDateString('en', {
           month: 'long',
           day: '2-digit',
           year: 'numeric'
-        })}</a
-      >
+        })}
+      </a>
     </li>
   {/each}
 </ul>

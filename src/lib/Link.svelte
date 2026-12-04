@@ -1,5 +1,5 @@
 <script>
-  let { portableText, children } = $props()
+  let {portableText, children} = $props()
 
   // Block javascript: URLs to prevent XSS via portable text links
   const safeHref = $derived.by(() => {
